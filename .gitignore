@@ -1,0 +1,32 @@
+# Ignore temporary or system files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.DS_Store
+Thumbs.db
+
+# Ignore Jupyter checkpoint folders
+.ipynb_checkpoints/
+
+# Ignore environment folders (if any)
+env/
+venv/
+
+# Ignore large or unnecessary files
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# Ignore temporary notebooks or backup files
+Untitled*.ipynb
+
+# Ignore IDE or editor settings
+.vscode/
+.idea/
+
+# Optional: If you have very large datasets
+data/raw/
